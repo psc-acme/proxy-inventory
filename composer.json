@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/proxy-inventory",
+    "description": "Package proxy-inventory for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ProxyInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/http-kernel": "^6.2",
+        "symfony/serializer": "^7.0",
+        "ramsey/uuid": "^4.0"
+    },
+    "require-dev": {
+        "rector/rector": "^1.0",
+        "behat/behat": "^3.14",
+        "phpstan/phpstan": "^1.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
